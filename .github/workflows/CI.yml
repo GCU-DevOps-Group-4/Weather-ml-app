@@ -8,7 +8,7 @@ on:
 
 env:
   IMAGE: cnoel1/weather-ml-app
-  VERSION: v1
+  VERSION: v2
 
 jobs:
   build:
